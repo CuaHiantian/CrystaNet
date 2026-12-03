@@ -76,7 +76,7 @@ CONFIG = {
 
     # Class-balancing options
     "class_weight_mode": "manual",     # "auto" | "manual" | None
-    "manual_class_weights": [  ,  ],   # Used when mode="manual"; order is [F0 weight, F1 weight].
+    "manual_class_weights": [1,7],   # Used when mode="manual"; order is [F0 weight, F1 weight].
 
     "use_focal_loss": False,         # True selects FocalLoss.
     "focal_gamma": 2.0,
